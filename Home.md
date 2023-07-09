@@ -16,10 +16,6 @@ If you're new to Dev-In-A-Box Solutions, start with our [Getting Started Guide](
 
 Dev-In-A-Box Solutions is open to contributions! If you're interested in improving our projects, check out our [Contributing Guide](https://github.com/Dev-In-A-Box-Solutions/.github/wiki/Contributing) for more details.
 
-## Contact Us
-
-If you have any questions, suggestions, or feedback, don't hesitate to [contact us](https://devinaboxsolutions.com/contact). We're always happy to hear from our users!
-
 ## License
 
 All of our open-source software is released under the [MIT License](https://github.com/Dev-In-A-Box-Solutions/.github/blob/main/LICENSE).
